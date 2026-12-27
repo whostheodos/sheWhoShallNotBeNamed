@@ -1,0 +1,7 @@
+.env
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+scan-checkpoints.json
+scan-checkpoints.tmp
